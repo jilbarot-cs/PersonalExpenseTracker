@@ -53,3 +53,9 @@ Through this project, I practiced using C++ structures, vectors, maps, functions
 - Allow users to delete or edit expenses.
 - Add a monthly spending budget.
 - Display spending trends over time.
+
+## Program Output
+
+Here is an example of the Personal Expense Tracker running:
+
+![Personal Expense Tracker Output](expense-tracker.png)
