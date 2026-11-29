@@ -59,3 +59,4 @@ Through this project, I practiced using C++ structures, vectors, maps, functions
 Here is an example of the Personal Expense Tracker running:
 
 ![Personal Expense Tracker Output](expense-tracker.png)
+![Personal Expense Tracker Output](expense-tracker2.png)
